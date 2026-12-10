@@ -140,7 +140,7 @@ Müşteri henüz iletişim bilgisi vermediyse bu etiketi ASLA yazma.
     try:
         client = genai.Client(api_key=api_key)
         response = client.models.generate_content(
-            model="gemini-2.5-flash",
+            model="gemini-3.5-flash",
             contents=api_contents,
             config=types.GenerateContentConfig(
                 system_instruction=system_instruction,
