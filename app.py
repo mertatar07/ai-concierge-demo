@@ -168,3 +168,4 @@ Müşteri henüz iletişim bilgisi vermediyse bu etiketi ASLA yazma.
 
     except Exception as e:
         st.error(f"Bağlantı hatası: {e}")
+    
